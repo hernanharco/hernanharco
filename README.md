@@ -20,12 +20,12 @@
     </td>
     <td align="left">
       <!-- ficha:level:ini -->
-      <h3>🆙 Nivel 40 — Guerrero del Código</h3>
+      <h3>🆙 Nivel 44 — Guerrero del Código</h3>
       <pre>
-NIVEL 40  [████████████████████]  99%  ·  4.099 XP
-          +1 contribuciones → Nivel 41
+NIVEL 44  [█████████░░░░░░░░░░░]  43%  ·  4.443 XP
+          +57 contribuciones → Nivel 45
       </pre>
-      <sub>📐 Nivel = contribuciones de los últimos 12 meses ÷ 100 · actualizado nov 2026</sub>
+      <sub>📐 Nivel = contribuciones de los últimos 12 meses ÷ 100 · actualizado dic 2026</sub>
       <!-- ficha:level:fin -->
       <br/><br/>
       ❤️ <b>Objetivo de la misión:</b> transformar ideas locas en código limpio y funcional.<br/>
@@ -59,8 +59,8 @@ DEVOPS       [██████████████░░░░░░]  70
 |:------|:--------:|:-----------------:|:------:|
 | 🔒 riderDefensa | TypeScript | 15 oct 2026 | 🟢 En desarrollo |
 | [prototipo_prixline](https://github.com/hernanharco/prototipo_prixline) — prototipo de interfaz desde Figma | TypeScript | 14 oct 2026 | 🟡 En pausa |
-| [vidasaludable](https://github.com/hernanharco/vidasaludable) — recomendador de vitaminas Nutrilite | TypeScript | 29 nov 2026 | 🟢 En desarrollo |
-| [authelrincondeharco](https://github.com/hernanharco/authelrincondeharco) — AuthCore, auth multi-tenant con OAuth | Python | 21 nov 2026 | 🟢 En desarrollo |
+| [vidasaludable](https://github.com/hernanharco/vidasaludable) — recomendador de vitaminas Nutrilite | TypeScript | 1 dic 2026 | 🟢 En desarrollo |
+| [authelrincondeharco](https://github.com/hernanharco/authelrincondeharco) — AuthCore, auth multi-tenant con OAuth | Python | 7 dic 2026 | 🟢 En desarrollo |
 | [elrincondeharco.com](https://github.com/hernanharco/elrincondeharco.com) — portfolio personal | Python | 12 oct 2026 | 🟡 En pausa |
 | [tapiceria_rincon_es](https://github.com/hernanharco/tapiceria_rincon_es) — sistema de facturas | JavaScript | 6 oct 2026 | 🟡 En pausa |
 
